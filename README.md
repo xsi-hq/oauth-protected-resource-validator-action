@@ -1,5 +1,7 @@
 # OAuth Protected Resource Validator (Apify)
 
+Product page: https://xsi-hq.github.io/paid-apify-catalog/oauth-protected-resource-validator/
+
 GitHub Action that runs the public Apify Actor [xsi/oauth-protected-resource-validator](https://apify.com/xsi/oauth-protected-resource-validator) and writes the dataset rows to results.json.
 
 The Actor is paid per event on Apify and is billed to the Apify account whose token you provide. No Base USDC wallet is needed.
